@@ -1,0 +1,7 @@
+.venv/
+*.zip
+__pycache__/
+*.pyc
+.DS_Store
+.env
+customer_sales_analysis.zip
